@@ -24,7 +24,7 @@
 
 ```bash
 git clone https://github.com/stablyai/orca.git ~/code/orca
-git clone https://github.com/warren830/orca-selfhost.git ~/code/orca-selfhost
+git clone https://github.com/xiehust/orca-selfhost.git ~/code/orca-selfhost
 cd ~/code/orca-selfhost
 
 # 栈名、区域、AWS profile；区域要有默认 VPC
